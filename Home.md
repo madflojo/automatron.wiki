@@ -90,8 +90,8 @@ actions:
 
 ## Next Steps
 
-* Follow our quick start guide: [Automatron in 10 minutes](docs/quick-start.md)
-* Check out [example Runbooks](config/runbooks/examples) for automating common tasks
-* Read our [Runbook Reference](docs/runbooks/runbooks.md) documentation to better understand the anatomy of a Runbook
+* Follow our quick start guide: [Automatron in 10 minutes](Automatron-in-10-minutes)
+* Check out [example Runbooks](https://github.com/madflojo/automatron/tree/master/config/runbooks/examples) for automating common tasks
+* Read our [Runbook Reference](Runbooks) documentation to better understand the anatomy of a Runbook
 * Follow [@Automatronio on Twitter](https://twitter.com/automatronio) to keep up to date
 * Join [#Automatron on Gitter](https://gitter.im/madflojo/automatron) for help or just to hang out
