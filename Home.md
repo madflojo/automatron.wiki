@@ -93,5 +93,6 @@ actions:
 * Follow our quick start guide: [Automatron in 10 minutes](Automatron-in-10-minutes)
 * Check out [example Runbooks](https://github.com/madflojo/automatron/tree/master/config/runbooks/examples) for automating common tasks
 * Read our [Runbook Reference](Runbooks) documentation to better understand the anatomy of a Runbook
+* Deploy a [Docker container](https://hub.docker.com/r/madflojo/automatron/) instance of Automatron
 * Follow [@Automatronio on Twitter](https://twitter.com/automatronio) to keep up to date
 * Join [#Automatron on Gitter](https://gitter.im/madflojo/automatron) for help or just to hang out
